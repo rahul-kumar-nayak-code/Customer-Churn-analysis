@@ -2,6 +2,10 @@
 
 ## Project Overview
 
+My project is Telecom Customer Churn Analysis. The main goal of this project was to understand why customers leave the telecom company and identify the factors that affect customer churn. I used Python for this project. First, I imported the dataset and cleaned the data by handling missing values, checking data types, and removing unnecessary data. Then, I analyzed the data using Pandas and created visualizations with Matplotlib and Seaborn to understand customer behavior.
+
+Challenge: One challenge I faced was cleaning the data because some values were missing or not in the correct format. I solved this by checking the data carefully and cleaning it before starting the analysis.
+
 This project focuses on analyzing customer churn behavior in a telecom company using Python and Exploratory Data Analysis (EDA). The objective is to identify key factors contributing to customer attrition and provide actionable business recommendations to improve customer retention.
 
 ## Business Problem
